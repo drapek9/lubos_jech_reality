@@ -24,7 +24,7 @@
   function header(activePage) {
     return '<header class="header" id="header">' +
       '<div class="container header__inner">' +
-        '<a href="index.html" class="header__logo" aria-label="Luboš Jech — domovská stránka">' +
+        '<a href="index.html" class="header__logo" aria-label="Luboš Jech - domovská stránka">' +
           '<img src="images/logo_lj.png" alt="" class="header__logo-img" width="67" height="67">' +
           '<span class="header__logo-text">' +
             '<span class="header__logo-line"><span class="header__logo-accent">Makléř</span>, který</span>' +
@@ -91,7 +91,8 @@
           '</div>' +
         '</div>' +
         '<div class="footer__bottom">' +
-          '<p>&copy; 2026 Luboš Jech — Realitní makléř H&amp;V Reality. Všechna práva vyhrazena.</p>' +
+          '<p>&copy; 2026 Luboš Jech - Realitní makléř H&amp;V Reality. Všechna práva vyhrazena.</p>' +
+          '<p class="footer__credit">Web vytvořil <a href="https://simondrapal.cz/" target="_blank" rel="noopener noreferrer" class="footer__credit-link">Šimon Drápal</a></p>' +
         '</div>' +
       '</div>' +
     '</footer>';

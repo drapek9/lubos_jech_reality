@@ -1,5 +1,5 @@
 /**
- * Luboš Jech — Realitní makléř
+ * Luboš Jech - Realitní makléř
  * Main JavaScript
  */
 
@@ -17,13 +17,24 @@
       price: '10 500 000 Kč',
       location: 'Řásná, okres Jihlava',
       type: 'dum',
+      typeLabel: 'Rodinný dům',
       disposition: '4+1',
       area: '179 m²',
+      landArea: '3 394 m²',
+      condition: 'Ve výborném stavu',
+      ownership: 'Osobní vlastnictví',
       status: 'available',
       statusLabel: 'V nabídce',
       image: 'https://hvreality.cz/wp-content/uploads/2026/03/Rasna_2-9_47450.webp',
       url: 'https://hvreality.cz/prodej-nemovitosti/prodej-rodinneho-domu-rasna-okres-jihlava-prodej-rodinneho-domu-s-rybnikem-179-m2-rasna-873/',
-      description: 'Výjimečný dům u rybníka v obci Řásná. Užitná plocha 179 m², pozemek 3 394 m² včetně soukromého rybníka cca 2 000 m². Objekt ve výborném stavu, připraven k okamžitému užívání.'
+      description: 'Výjimečný dům u rybníka v obci Řásná na Vysočině. Nemovitost nabízí prostorné bydlení i jedinečný soukromý rybník - ideální pro rodinu hledající klid, soukromí a kontakt s přírodou.',
+      detailText: 'Dům je ve výborném stavu a připraven k okamžitému užívání bez nutnosti velkých investic. Pozemek zahrnuje zahradu i vodní plochu, která dává celé nemovitosti výjimečný charakter.',
+      highlights: [
+        'Soukromý rybník cca 2 000 m²',
+        'Připraveno k okamžitému nastěhování',
+        'Prostorný pozemek 3 394 m²',
+        'Klidná lokalita na Vysočině'
+      ]
     },
     {
       id: 2,
@@ -31,13 +42,24 @@
       price: '4 290 000 Kč',
       location: 'Jitkov, okres Havlíčkův Brod',
       type: 'dum',
+      typeLabel: 'Rodinný dům',
       disposition: '5+1',
       area: '110 m²',
+      landArea: '1 948 m²',
+      condition: 'K rekonstrukci',
+      ownership: 'Osobní vlastnictví',
       status: 'available',
       statusLabel: 'V nabídce',
       image: 'https://hvreality.cz/wp-content/uploads/2026/05/11_52366.webp',
       url: 'https://hvreality.cz/prodej-nemovitosti/prodej-rodinneho-domu-jitkov-okres-havlickuv-brod-prodej-rodinneho-domu-110-m2-jitkov-1007/',
-      description: 'Rodinný dům 5+1 s pozemkem 1 948 m² v klidné lokalitě mimo hlavní silnici. Ideální základ pro rekonstrukci i investici včetně možnosti výstavby dalšího domu.'
+      description: 'Rodinný dům 5+1 s velkým pozemkem v klidné části Jitkova, mimo hlavní silnici. Skvělá příležitost pro vlastní bydlení i investiční projekt.',
+      detailText: 'Dispozice 5+1 nabízí dostatek prostoru pro rodinu. Velký pozemek umožňuje zahradu, relax i případnou rozšířenou výstavbu - včetně možnosti postavit další objekt.',
+      highlights: [
+        'Pozemek 1 948 m²',
+        'Možnost výstavby dalšího domu',
+        'Klidná poloha mimo hlavní silnici',
+        'Potenciál pro rekonstrukci i investici'
+      ]
     },
     {
       id: 3,
@@ -45,13 +67,24 @@
       price: '1 399 000 Kč',
       location: 'Jihlava – Hošov',
       type: 'dum',
+      typeLabel: 'Chata',
       disposition: 'Chata',
       area: '23 m²',
+      landArea: '400 m²',
+      condition: 'Udržovaná',
+      ownership: 'Osobní vlastnictví',
       status: 'available',
       statusLabel: 'V nabídce',
       image: 'https://hvreality.cz/wp-content/uploads/2025/12/01_31956.jpg',
       url: 'https://hvreality.cz/prodej-nemovitosti/prodej-chaty-jihlava-okres-jihlava-prodej-chata-23-m2-jihlava-hosov-638/',
-      description: 'Chata 23 m² s pozemkem 400 m² kousek od Jihlavy. Klidné místo obklopené přírodou s obrovským potenciálem pro rekreaci i trvalé bydlení.'
+      description: 'Chata s pozemkem 400 m² v Hošově u Jihlavy. Ideální jako rekreační útočiště v přírodě s dobrou dostupností města.',
+      detailText: 'Nemovitost je vhodná pro víkendové pobyty i postupnou úpravu k celoročnímu bydlení. Okolí nabízí lesy, cyklostezky a klidné prostředí Vysočiny.',
+      highlights: [
+        'Pozemek 400 m²',
+        'Kousek od Jihlavy',
+        'Rekreace i trvalé bydlení',
+        'Příroda v dosahu'
+      ]
     },
     {
       id: 4,
@@ -59,36 +92,68 @@
       price: '2 082 000 Kč',
       location: 'Hrutov, okres Jihlava',
       type: 'dum',
+      typeLabel: 'Rodinný dům',
       disposition: '3+1',
       area: '85 m²',
+      landArea: '180 m²',
+      condition: 'K rekonstrukci',
+      building: 'Cihlová stavba',
+      ownership: 'Osobní vlastnictví',
       status: 'available',
       statusLabel: 'V nabídce',
       image: 'https://hvreality.cz/wp-content/uploads/2026/05/10_52335.webp',
       url: 'https://hvreality.cz/prodej-nemovitosti/prodej-rodinneho-domu-hrutov-okres-jihlava-prodej-rodinneho-domu-85-m2-hrutov-1006/',
-      description: 'Cihlový dům 3+1 v klidné obci Hrutov, pozemek 180 m². Nemovitost určená ke kompletní rekonstrukci s potenciálem vytvořit moderní bydlení na míru.'
+      description: 'Cihlový rodinný dům 3+1 v klidné obci Hrutov. Připravený projekt pro ty, kdo chtějí vytvořit moderní bydlení podle vlastních představ.',
+      detailText: 'Nemovitost vyžaduje kompletní rekonstrukci, což otevírá prostor pro nové dispozice, materiály i energetické standardy. Menší pozemek 180 m² postačí pro zahradu a parkování.',
+      highlights: [
+        'Cihlová konstrukce',
+        'Dispozice 3+1',
+        'Klidná obec u Jihlavy',
+        'Vlastní rekonstrukce na míru'
+      ]
     }
   ];
 
   const DEALS = [
     {
       id: 1,
-      location: 'Mohelno',
+      location: 'Mohelno, okres Třebíč',
       type: 'Rodinný dům a dílny 210 m²',
+      typeLabel: 'Rodinný dům',
+      area: '210 m²',
+      landArea: '1 141 m²',
       result: 'Prodáno',
       category: ['prodano', 'domy'],
       image: 'https://hvreality.cz/wp-content/uploads/2026/04/RD_Mohelno-4_52295.webp',
       url: 'https://hvreality.cz/prodej-nemovitosti/prodej-rodinneho-domu-mohelno-okres-trebic-prodej-rodinneho-domu-a-dilen-210-m2-mohelno-651/',
-      description: 'Rodinný dům s dílnami 210 m² na pozemku 1 141 m² v Mohelně. Nemovitost byla úspěšně prodána.'
+      description: 'Rodinný dům s dílnami v Mohelně - prostorná nemovitost s praktickým zázemím pro práci i bydlení.',
+      detailText: 'Nemovitost zahrnovala obytnou část i dílenské prostory na pozemku 1 141 m². Prodej byl úspěšně dokončen v rámci komplexního realitního servisu.',
+      highlights: [
+        'Užitná plocha 210 m²',
+        'Pozemek 1 141 m²',
+        'Dílenské prostory',
+        'Úspěšně realizovaný prodej'
+      ]
     },
     {
       id: 2,
-      location: 'Mladé Břiště',
+      location: 'Mladé Břiště, okres Pelhřimov',
       type: 'Rodinný dům 120 m²',
+      typeLabel: 'Rodinný dům',
+      area: '120 m²',
+      landArea: '933 m²',
       result: 'Prodáno',
       category: ['prodano', 'domy'],
       image: 'https://hvreality.cz/wp-content/uploads/2025/08/2_32640-1.jpg',
       url: 'https://hvreality.cz/prodej-nemovitosti/prodej-rodinneho-domu-mlade-briste-okres-pelhrimov-prodej-rodinneho-domu-120-m2-mlade-briste-658/',
-      description: 'Rodinný dům 120 m² s pozemkem 933 m² v Mladém Břišti. Nemovitost byla úspěšně prodána.'
+      description: 'Rodinný dům 120 m² v Mladém Břišti - klasická venkovská nemovitost s prostorným pozemkem.',
+      detailText: 'Dům na pozemku 933 m² nabízel dostatek prostoru pro rodinné bydlení i zahradu. Prodej proběhl hladce díky cílené prezentaci a aktivnímu oslovování zájemců.',
+      highlights: [
+        'Užitná plocha 120 m²',
+        'Pozemek 933 m²',
+        'Rodinné bydlení na venkově',
+        'Úspěšně realizovaný prodej'
+      ]
     }
   ];
 
@@ -108,7 +173,7 @@
     {
       name: 'Petra a Martin Novákovi',
       role: 'Prodej rodinného domu, Jihlava',
-      quote: 'Luboš nám pomohl prodat dům za cenu, kterou jsme ani neočekávali. Profesionální přístup, skvělá komunikace a hlavně — výsledek. Doporučujeme všemi deseti.',
+      quote: 'Luboš nám pomohl prodat dům za cenu, kterou jsme ani neočekávali. Profesionální přístup, skvělá komunikace a hlavně - výsledek. Doporučujeme všemi deseti.',
       rating: 5
     },
     {
@@ -132,7 +197,7 @@
     {
       name: 'MUDr. Eva Králová',
       role: 'Prodej bytu, Telč',
-      quote: 'Jako lékařka nemám čas řešit prodej nemovitosti. Luboš se postaral o vše — od fotografií po právní servis. Nemusela jsem se o nic starat.',
+      quote: 'Jako lékařka nemám čas řešit prodej nemovitosti. Luboš se postaral o vše - od fotografií po právní servis. Nemusela jsem se o nic starat.',
       rating: 5
     }
   ];
@@ -144,8 +209,6 @@
   let header;
   let burger;
   let nav;
-  const modal = document.getElementById('modal');
-  const modalBody = document.getElementById('modal-body');
   const toast = document.getElementById('toast');
   const estimateForm = document.getElementById('estimate-form');
   const currentPage = document.body.dataset.page || 'home';
@@ -351,6 +414,17 @@
     });
   }
 
+  function propertyDetailUrl(item, sold) {
+    var url = 'nemovitost.html?id=' + item.id;
+    if (sold) url += '&prodano=1';
+    return url;
+  }
+
+  function findProperty(id, sold) {
+    var list = sold ? DEALS : LISTINGS;
+    return list.find(function (item) { return item.id === id; }) || null;
+  }
+
   function initListings(limit) {
     var grid = document.getElementById('listings-grid');
     if (!grid) return;
@@ -399,23 +473,14 @@
       grid.appendChild(card);
     });
 
-    grid.querySelectorAll('.property-card').forEach(function (card) {
-      card.addEventListener('click', function () {
-        var id = parseInt(card.dataset.id, 10);
-        var item = LISTINGS.find(function (l) { return l.id === id; });
-        if (item) openPropertyModal(item);
-      });
-    });
   }
 
   function createPropertyCard(item) {
     var badgeClass = item.status === 'reserved' ? 'property-card__badge--reserved' : '';
 
-    var card = document.createElement('article');
+    var card = document.createElement('a');
     card.className = 'property-card reveal visible';
-    card.dataset.id = item.id;
-    card.setAttribute('role', 'button');
-    card.setAttribute('tabindex', '0');
+    card.href = propertyDetailUrl(item, false);
     card.setAttribute('aria-label', item.title + ', ' + item.price);
 
     card.innerHTML =
@@ -434,13 +499,6 @@
           '<span>' + item.area + '</span>' +
         '</div>' +
       '</div>';
-
-    card.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        card.click();
-      }
-    });
 
     return card;
   }
@@ -488,99 +546,170 @@
     grid.innerHTML = '';
 
     items.forEach(function (item, index) {
-      var card = document.createElement('article');
+      var card = document.createElement('a');
       card.className = 'deal-card reveal visible';
-      card.dataset.id = item.id;
-      card.setAttribute('role', 'button');
-      card.setAttribute('tabindex', '0');
+      card.href = propertyDetailUrl(item, true);
+      card.setAttribute('aria-label', item.location + ' - ' + item.type + ', ' + item.result);
       card.style.transitionDelay = index * 0.06 + 's';
 
       card.innerHTML =
-        '<img class="deal-card__image" src="' + item.image + '" alt="' + item.location + ' — ' + item.type + '" loading="lazy" width="500" height="650">' +
+        '<img class="deal-card__image" src="' + item.image + '" alt="' + item.location + ' - ' + item.type + '" loading="lazy" width="500" height="650">' +
         '<div class="deal-card__overlay">' +
           '<span class="deal-card__result">' + item.result + '</span>' +
           '<h3 class="deal-card__location">' + item.location + '</h3>' +
           '<p class="deal-card__type">' + item.type + '</p>' +
         '</div>';
 
-      card.addEventListener('click', function () {
-        openDealModal(item);
-      });
-
-      card.addEventListener('keydown', function (e) {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          openDealModal(item);
-        }
-      });
-
       grid.appendChild(card);
     });
   }
 
   /* ==========================================================================
-     MODAL
+     PROPERTY DETAIL PAGE
      ========================================================================== */
 
-  function openPropertyModal(item) {
-    if (!modal || !modalBody) return;
-
-    modalBody.innerHTML =
-      '<img class="modal__image" src="' + item.image + '" alt="' + item.title + '">' +
-      '<h2 class="modal__title" id="modal-title">' + item.title + '</h2>' +
-      '<p class="modal__price">' + item.price + '</p>' +
-      '<div class="modal__details">' +
-        '<div class="modal__detail"><p class="modal__detail-label">Lokalita</p><p class="modal__detail-value">' + item.location + '</p></div>' +
-        '<div class="modal__detail"><p class="modal__detail-label">Dispozice</p><p class="modal__detail-value">' + item.disposition + '</p></div>' +
-        '<div class="modal__detail"><p class="modal__detail-label">Plocha</p><p class="modal__detail-value">' + item.area + '</p></div>' +
-        '<div class="modal__detail"><p class="modal__detail-label">Stav</p><p class="modal__detail-value">' + item.statusLabel + '</p></div>' +
-      '</div>' +
-      '<p class="modal__desc">' + item.description + '</p>' +
-      (item.url ? '<a href="' + item.url + '" class="btn btn--outline-dark btn--full" target="_blank" rel="noopener noreferrer">Detail na H&amp;V Reality</a>' : '') +
-      '<a href="' + contactUrl + '" class="btn btn--accent btn--full" data-modal-close>Mám zájem — kontaktujte mě</a>';
-
-    openModal();
+  function propertyDetailSpec(label, value) {
+    return '<div class="property-detail__spec">' +
+      '<p class="property-detail__spec-label">' + label + '</p>' +
+      '<p class="property-detail__spec-value">' + value + '</p>' +
+    '</div>';
   }
 
-  function openDealModal(item) {
-    if (!modal || !modalBody) return;
+  function buildPropertySpecs(item, sold) {
+    var rows = [];
 
-    modalBody.innerHTML =
-      '<img class="modal__image" src="' + item.image + '" alt="' + item.location + '">' +
-      '<h2 class="modal__title" id="modal-title">' + item.location + ' — ' + item.type + '</h2>' +
-      '<p class="modal__price">' + item.result + '</p>' +
-      '<p class="modal__desc">' + item.description + '</p>' +
-      (item.url ? '<a href="' + item.url + '" class="btn btn--outline-dark btn--full" target="_blank" rel="noopener noreferrer">Detail na H&amp;V Reality</a>' : '') +
-      '<a href="' + estimateUrl + '" class="btn btn--accent btn--full" data-modal-close>Chci prodat podobně</a>';
+    if (sold) {
+      if (item.typeLabel) rows.push(['Typ nemovitosti', item.typeLabel]);
+      if (item.type) rows.push(['Dispozice / typ', item.type]);
+      if (item.area) rows.push(['Užitná plocha', item.area]);
+      if (item.landArea) rows.push(['Pozemek', item.landArea]);
+      rows.push(['Výsledek', item.result]);
+      if (item.location) rows.push(['Lokalita', item.location]);
+    } else {
+      if (item.typeLabel) rows.push(['Typ nemovitosti', item.typeLabel]);
+      rows.push(['Dispozice', item.disposition]);
+      rows.push(['Užitná plocha', item.area]);
+      if (item.landArea) rows.push(['Pozemek', item.landArea]);
+      if (item.condition) rows.push(['Stav', item.condition]);
+      if (item.building) rows.push(['Konstrukce', item.building]);
+      if (item.ownership) rows.push(['Vlastnictví', item.ownership]);
+      rows.push(['Stav nabídky', item.statusLabel]);
+    }
 
-    openModal();
+    return rows.map(function (row) {
+      return propertyDetailSpec(row[0], row[1]);
+    }).join('');
   }
 
-  function openModal() {
-    if (!modal) return;
-    modal.hidden = false;
-    document.body.style.overflow = 'hidden';
+  function renderPropertyHighlights(item) {
+    var wrap = document.getElementById('property-highlights');
+    var list = document.getElementById('property-highlights-list');
+    if (!wrap || !list || !item.highlights || !item.highlights.length) {
+      if (wrap) wrap.hidden = true;
+      return;
+    }
 
-    var closeBtn = modal.querySelector('.modal__close');
-    if (closeBtn) closeBtn.focus();
+    list.innerHTML = item.highlights.map(function (text) {
+      return '<li>' + text + '</li>';
+    }).join('');
+    wrap.hidden = false;
   }
 
-  function closeModal() {
-    if (!modal) return;
-    modal.hidden = true;
-    document.body.style.overflow = '';
-  }
+  function initPropertyDetail() {
+    var content = document.getElementById('property-detail-content');
+    var empty = document.getElementById('property-detail-empty');
+    if (!content || !empty) return;
 
-  function initModal() {
-    if (!modal) return;
+    var params = new URLSearchParams(window.location.search);
+    var id = parseInt(params.get('id'), 10);
+    var sold = params.get('prodano') === '1';
+    var item = findProperty(id, sold);
 
-    modal.querySelectorAll('[data-modal-close]').forEach(function (el) {
-      el.addEventListener('click', closeModal);
-    });
+    if (!item) {
+      content.hidden = true;
+      empty.hidden = false;
+      document.title = 'Nemovitost nenalezena | Luboš Jech';
+      return;
+    }
 
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && !modal.hidden) closeModal();
-    });
+    var image = document.getElementById('property-image');
+    var status = document.getElementById('property-status');
+    var location = document.getElementById('property-location');
+    var title = document.getElementById('property-title');
+    var price = document.getElementById('property-price');
+    var specs = document.getElementById('property-specs');
+    var desc = document.getElementById('property-desc');
+    var detailText = document.getElementById('property-detail-text');
+    var hvLink = document.getElementById('property-hv-link');
+    var ctaPrimary = document.getElementById('property-cta-primary');
+    var backLink = document.getElementById('property-back');
+
+    if (sold) {
+      var pageTitle = item.location + ' - ' + item.type;
+      document.title = pageTitle + ' | Luboš Jech';
+      if (image) {
+        image.src = item.image;
+        image.alt = pageTitle;
+      }
+      if (status) status.textContent = item.result;
+      if (location) location.textContent = item.location;
+      if (title) title.textContent = pageTitle;
+      if (price) price.textContent = item.result;
+      if (specs) specs.innerHTML = buildPropertySpecs(item, true);
+      if (desc) desc.textContent = item.description;
+      if (detailText) {
+        if (item.detailText) {
+          detailText.textContent = item.detailText;
+          detailText.hidden = false;
+        } else {
+          detailText.hidden = true;
+        }
+      }
+      renderPropertyHighlights(item);
+      if (ctaPrimary) {
+        ctaPrimary.href = estimateUrl;
+        ctaPrimary.textContent = 'Chci prodat podobně';
+      }
+    } else {
+      document.title = item.title + ' | Luboš Jech';
+      if (image) {
+        image.src = item.image;
+        image.alt = item.title;
+      }
+      if (status) status.textContent = item.statusLabel;
+      if (location) location.textContent = item.location;
+      if (title) title.textContent = item.title;
+      if (price) price.textContent = item.price;
+      if (specs) specs.innerHTML = buildPropertySpecs(item, false);
+      if (desc) desc.textContent = item.description;
+      if (detailText) {
+        if (item.detailText) {
+          detailText.textContent = item.detailText;
+          detailText.hidden = false;
+        } else {
+          detailText.hidden = true;
+        }
+      }
+      renderPropertyHighlights(item);
+      if (ctaPrimary) {
+        ctaPrimary.href = contactUrl;
+        ctaPrimary.textContent = 'Mám zájem - kontaktujte mě';
+      }
+    }
+
+    if (hvLink) {
+      if (item.url) {
+        hvLink.href = item.url;
+        hvLink.hidden = false;
+      } else {
+        hvLink.hidden = true;
+      }
+    }
+
+    if (backLink) backLink.href = 'nabidka.html';
+
+    empty.hidden = true;
+    content.hidden = false;
   }
 
   /* ==========================================================================
@@ -1090,23 +1219,50 @@
     return slide;
   }
 
-  function renderTestimonialSlide(item) {
+  function buildTestimonialCardMarkup(item) {
     var stars = '';
-    for (var i = 0; i < item.rating; i++) {
+    var i;
+
+    for (i = 0; i < item.rating; i++) {
       stars += '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>';
     }
 
+    return (
+      '<div class="testimonial-card__stars" aria-label="Hodnocení ' + item.rating + ' z 5">' + stars + '</div>' +
+      '<blockquote class="testimonial-card__quote">„' + item.quote + '"</blockquote>' +
+      '<p class="testimonial-card__author">' + item.name + '</p>' +
+      '<p class="testimonial-card__role">' + item.role + '</p>'
+    );
+  }
+
+  function renderTestimonialSlide(item) {
     var slide = document.createElement('div');
     slide.className = 'testimonial-slide';
-    slide.innerHTML =
-      '<div class="testimonial-card">' +
-        '<div class="testimonial-card__stars" aria-label="Hodnocení ' + item.rating + ' z 5">' + stars + '</div>' +
-        '<blockquote class="testimonial-card__quote">„' + item.quote + '"</blockquote>' +
-        '<p class="testimonial-card__author">' + item.name + '</p>' +
-        '<p class="testimonial-card__role">' + item.role + '</p>' +
-      '</div>';
-
+    slide.innerHTML = '<div class="testimonial-card">' + buildTestimonialCardMarkup(item) + '</div>';
     return slide;
+  }
+
+  function initTestimonialsPreview() {
+    var container = document.getElementById('about-testimonials-preview');
+    var count;
+    var preview;
+    var item;
+    var card;
+    var i;
+
+    if (!container) return;
+
+    count = window.matchMedia('(min-width: 768px)').matches ? 3 : 1;
+    preview = TESTIMONIALS.slice(0, count);
+    container.innerHTML = '';
+
+    for (i = 0; i < preview.length; i++) {
+      item = preview[i];
+      card = document.createElement('article');
+      card.className = 'testimonial-card';
+      card.innerHTML = buildTestimonialCardMarkup(item);
+      container.appendChild(card);
+    }
   }
 
   /* ==========================================================================
@@ -1310,6 +1466,65 @@
     setStep(0);
   }
 
+  function initContactForm() {
+    var form = document.getElementById('contact-form');
+    var nameField;
+    var emailField;
+    var phoneField;
+    var msgField;
+    var fields;
+    var valid;
+    var phoneDigits;
+    var data;
+    var key;
+
+    if (!form) return;
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      nameField = form.querySelector('#cf-name');
+      emailField = form.querySelector('#cf-email');
+      phoneField = form.querySelector('#cf-phone');
+      msgField = form.querySelector('#cf-msg');
+      fields = [nameField, emailField, phoneField, msgField];
+      valid = true;
+
+      fields.forEach(function (field) {
+        field.classList.remove('error');
+        if (!field.value.trim()) {
+          field.classList.add('error');
+          valid = false;
+        }
+      });
+
+      if (emailField.value && !isValidEmail(emailField.value)) {
+        emailField.classList.add('error');
+        valid = false;
+      }
+
+      phoneDigits = (phoneField.value || '').replace(/\D/g, '');
+      if (phoneDigits.length < 9) {
+        phoneField.classList.add('error');
+        valid = false;
+      }
+
+      if (!valid) {
+        showToast('Vyplňte prosím všechna pole správně.');
+        return;
+      }
+
+      data = {};
+      new FormData(form).forEach(function (value, formKey) {
+        data[formKey] = value;
+      });
+
+      console.log('Contact form submitted:', data);
+      showToast('Děkujeme! Brzy vás budeme kontaktovat.');
+      form.reset();
+    });
+  }
+
   function initForm() {
     if (!estimateForm) return;
 
@@ -1408,7 +1623,7 @@
     var playPromise = video.play();
     if (playPromise !== undefined) {
       playPromise.catch(function () {
-        /* Autoplay blocked — poster image will show */
+        /* Autoplay blocked - poster image will show */
       });
     }
   }
@@ -1430,16 +1645,18 @@
         initDeals({ soldOnly: true, limit: 3 });
         initSocialVideos();
         initCarousels();
-        initModal();
         initHeroVideo();
         break;
       case 'nabidka':
         initPropertyViews();
         initListings();
         initDeals({ soldOnly: true });
-        initModal();
+        break;
+      case 'nemovitost':
+        initPropertyDetail();
         break;
       case 'o-mne':
+        initTestimonialsPreview();
         initProcessTimeline();
         break;
       case 'sluzby':
@@ -1447,7 +1664,7 @@
       case 'reference':
         break;
       case 'kontakt':
-        initFAQ();
+        initContactForm();
         break;
       case 'odhad':
         initEstimateWizard();
